@@ -1,0 +1,30 @@
+configuration:
+  tandoor_url:
+    name: Tandoor address (inside Home Assistant)
+    description: Leave as http://db21ed7f-tandoor-recipes for the Tandoor recipes app.
+  tandoor_public_url:
+    name: Tandoor address you open
+    description: Used for the link shown after an import, e.g. http://homeassistant.local or your Tailscale name. Optional.
+  tandoor_token:
+    name: Tandoor API token
+    description: In Tandoor, Settings → API → new token with scope "read write".
+  anthropic_api_key:
+    name: Anthropic API key
+    description: From console.anthropic.com → API keys.
+  import_token:
+    name: Import password
+    description: Any long random string. The iPhone Shortcut sends it so nobody else can use this app.
+  recipe_language:
+    name: Recipe language
+    description: Translate every recipe into this language, e.g. English. Leave empty to keep the post's language.
+  extra_keywords:
+    name: Extra tags
+    description: Comma-separated tags added to every imported recipe.
+  instagram_cookies:
+    name: Instagram cookies file
+    description: Optional cookies.txt from a logged-in Instagram session, for posts Instagram hides from visitors. Put it in the share folder.
+  claude_model:
+    name: Claude model
+    description: Optional. Defaults to claude-opus-5-5.
+network:
+  8000/tcp: Import form and the endpoint the iPhone Shortcut calls

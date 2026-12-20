@@ -1,0 +1,38 @@
+name: Instagram to Tandoor
+version: "1.0.0"
+slug: insta_to_tandoor
+description: Share an Instagram recipe post from your phone and save it in Tandoor
+url: https://github.com/antonskowronski/ha-insta-to-tandoor
+arch:
+  - aarch64
+  - amd64
+init: false
+startup: application
+boot: auto
+ports:
+  8000/tcp: 8765
+ports_description:
+  8000/tcp: Import form and the endpoint the iPhone Shortcut calls
+webui: "http://[HOST]:[PORT:8000]/"
+map:
+  - type: share
+    read_only: true
+options:
+  tandoor_url: "http://db21ed7f-tandoor-recipes"
+  tandoor_public_url: ""
+  tandoor_token: ""
+  anthropic_api_key: ""
+  import_token: ""
+  recipe_language: ""
+  extra_keywords: "instagram"
+  instagram_cookies: "/share/instagram_cookies.txt"
+schema:
+  tandoor_url: url
+  tandoor_public_url: "str?"
+  tandoor_token: password
+  anthropic_api_key: password
+  import_token: password
+  recipe_language: "str?"
+  extra_keywords: "str?"
+  instagram_cookies: "str?"
+  claude_model: "str?"

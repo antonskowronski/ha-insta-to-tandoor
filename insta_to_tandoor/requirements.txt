@@ -1,0 +1,7 @@
+anthropic>=2.23,<3
+fastapi>=0.168
+uvicorn>=0.54
+httpx>=0.29
+pydantic>=2.13
+# Instagram changes often; keep yt-dlp current (rebuild the image to update it)
+yt-dlp>=2026.12.12
